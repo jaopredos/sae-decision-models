@@ -19,3 +19,6 @@ results/sae_features/part_c*/*.parquet
 
 # Lixo do Finder no macOS
 .DS_Store
+
+# Position-order experiments: raw per-decision outputs and environments
+results/position_mechanism/
