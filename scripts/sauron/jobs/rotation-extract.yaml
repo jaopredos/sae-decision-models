@@ -1,0 +1,18 @@
+# Rotações cíclicas das opções, treino e teste: probabilidades e vetores dos marcadores nas 26 camadas (~3,4 vezes mais linhas que a extração da etapa 3).
+#
+#   sauron submit -c scripts/sauron/jobs/rotation-extract.yaml scripts/sauron/rotation.sauron
+
+name: rotation-extract
+image: pytorch/pytorch:2.13.0-cuda13.0-cudnn9-devel
+gpus: 1
+vram: 89
+# Medido (job 4173): pico 12,0 GiB de 12g, no teto (o RAM do cgroup conta page cache e as listas de vetores ficam na memória até a gravação). Terminou, mas sem folga: para repetir, peça 16g.
+memory: 12g
+cpus: 4
+max_time: 1h
+
+workspace: sae-decision-models
+
+env:
+  LIMIT: "0"
+  PIP_FREEZE_OUT: "results/sae_features/pip_freeze.txt"

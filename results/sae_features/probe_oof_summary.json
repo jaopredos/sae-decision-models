@@ -1,0 +1,19 @@
+{
+  "enc_17": {
+    "wd": 1e-05,
+    "oof_acc_train": 0.5758333333333333,
+    "oof_acc_dev": 0.5811111111111111,
+    "test_acc_fit_on_all_train": 0.5745,
+    "folds": 5,
+    "stage3_per_decision_layer": "enc_17",
+    "test_agreement_with_stage3": 0.998
+  },
+  "enc_08": {
+    "wd": 0.001,
+    "oof_acc_train": 0.5565,
+    "oof_acc_dev": 0.5777777777777777,
+    "test_acc_fit_on_all_train": 0.553,
+    "folds": 5,
+    "stage3_per_decision_layer": "enc_17"
+  }
+}
