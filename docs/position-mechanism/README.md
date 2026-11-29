@@ -7,6 +7,8 @@ origem inicial da sensibilidade nem uma causa universal em modelos System One.
 
 ## Relatórios
 
+- [Relatório completo: fundamentos, experimentos e resultados](COMPLETE_REPORT.md)
+- [Pergunta reformulada e síntese com os estudos de SAE](RESEARCH_QUESTION.md)
 - [Conclusão e confirmação no teste](confirmation/REPORT.md)
 - [Caminho isolado na descoberta](path/REPORT.md)
 - [Grupos de tokens na descoberta](factorial/REPORT.md)
