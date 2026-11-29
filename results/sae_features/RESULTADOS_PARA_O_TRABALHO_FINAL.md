@@ -230,7 +230,7 @@ Pergunta: **"O que acontece por dentro dos modelos System One que causa sensibil
 | Estabilidade entre sementes | `results/sae_features/seed_stability/`, `results/sae_features/ablation/*_s1/` |
 | Par em inglês | `results/sae_features/part_c/`, `part_c_sae_ft/` |
 | Pesos dos 10 SAEs | pacote `saes_laya.zip` (com `LEIA-ME.md` e `SHA256SUMS.txt`); também em `checkpoints/sae/` **no Mac do Vinícius e no cluster (não estão no git)** |
-| Estatísticas por feature (parquets), atribuições | no cluster e no Mac (não estão no git, ~270 MB) |
+| Estatísticas por feature | no git: tabelas leves de cada SAE (`feature_stats_{pred,corr}_{error,confusion}`, `prior_bias`, "probe acerta e Laya erra", `decision_views`, resumo de atribuição; até 2 MB cada). **Fora do git** (só no Mac e no cluster): `feature_stats_state_*` (20 a 27 MB) e `attribution_*.npz` (até 68 MB) |
 | Código | `run_*.py`, `src/`, `scripts/sauron/`; testes em `tests/` (`uv run pytest`) |
 
 **Para reproduzir:** `uv sync` (Python 3.14, torch 2.15, `uv.lock` versionado) e os scripts `run_*.py` na ordem listada em `.claude/CLAUDE.md` (esse arquivo não é versionado; a ordem também aparece no `REPORT.md` §9). Os jobs rodaram no cluster Sauron (GPU B200); os IDs dos jobs estão em `REPORT.md` §9.

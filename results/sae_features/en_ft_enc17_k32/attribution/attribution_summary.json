@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n_cases": 1200,
+    "n_wrong": 877,
+    "frac_fp32_argmax_differs_from_official": 0.011402508551881414,
+    "mean_delta": -0.41354614149613417,
+    "pooled_explained_fraction": 0.12268609018402665,
+    "markers_massive_pred": 50,
+    "markers_massive_corr": 25
+  },
+  "test": {
+    "n_cases": 400,
+    "n_wrong": 463,
+    "frac_fp32_argmax_differs_from_official": 0.0,
+    "mean_delta": -0.5255020891294109,
+    "pooled_explained_fraction": 0.07663271371812273,
+    "markers_massive_pred": 29,
+    "markers_massive_corr": 22
+  }
+}
