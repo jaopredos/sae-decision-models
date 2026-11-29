@@ -1,0 +1,3 @@
+model,n_descriptive,n_literal,acc_descriptive_pct,acc_literal_pct,n_correct_descriptive,n_correct_literal,official_card_descriptive_483_of_600,official_card_literal_391_of_600
+laya_multilingual,100,100,51.0,47.0,51,47,True,True
+julia1,100,100,81.0,64.0,81,64,True,True

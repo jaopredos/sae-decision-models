@@ -1,0 +1,8 @@
+{
+  "model": "julia1",
+  "n_examples": 50,
+  "n_calls_compared": 50,
+  "max_abs_probability_diff": 7.450580596923828e-08,
+  "argmax_agreement_rate": 1.0,
+  "method": "fresh AutoModel.from_config(encoder_config) + weights loaded from the 'encoder.' prefix of model.safetensors, head/scorer/type_emb reused, vs. captured engine.model.forward output, same input tensors"
+}

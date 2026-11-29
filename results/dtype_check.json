@@ -1,0 +1,10 @@
+{
+  "model": "laya_multilingual",
+  "n_examples": 100,
+  "device": "mps",
+  "reduced_dtype": "torch.float16",
+  "max_abs_prob_diff": 0.0043999999999999595,
+  "mean_abs_prob_diff": 0.00045800000000000463,
+  "n_choice_flips_reduced_vs_fp32": 0,
+  "flip_rate": 0.0
+}

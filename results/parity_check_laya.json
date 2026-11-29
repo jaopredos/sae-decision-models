@@ -1,0 +1,8 @@
+{
+  "model": "laya_multilingual",
+  "n_examples": 50,
+  "n_rows_compared": 50,
+  "max_abs_probability_diff": 0.0,
+  "argmax_agreement_rate": 1.0,
+  "method": "fresh AutoModel.from_pretrained(encoder_dir) + reused head/scorer/type_emb submodules vs. captured agent.model.forward output, same input tensors"
+}

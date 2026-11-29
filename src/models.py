@@ -21,7 +21,7 @@ import torch
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 JULIA_CHECKPOINT = REPO_ROOT / "data" / "julia1_repo"
-JULIA_VENV_PYTHON = REPO_ROOT / ".venv_julia" / "bin" / "python3"
+JULIA_VENV_PYTHON = REPO_ROOT / "julia_env" / ".venv" / "bin" / "python3"
 JULIA_WORKER = REPO_ROOT / "src" / "julia_worker.py"
 
 SEED = 0
