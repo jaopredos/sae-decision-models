@@ -3,16 +3,13 @@ __pycache__/
 .cache/
 data/activations/
 data/typed_decisions/
-results/probe_typed/smoke/
-
-# Configuração local do Claude Code (inclui o CLAUDE.md do projeto, não versionado)
-.claude/
 data/corpus*/
 checkpoints/
+results/probe_typed/smoke/
 results/*_smoke/
 results/probe_oof_smoke/
 
-# Estatísticas e atribuições grandes ficam no cluster e no Mac; o git leva só relatórios, tabelas e cartões
+# Estatísticas e atribuições grandes não são versionadas; o git leva tabelas, figuras e cartões
 results/sae_features/*/*.parquet
 results/sae_features/*/attribution/
 results/sae_features/part_c*/*.parquet
@@ -20,8 +17,8 @@ results/sae_features/part_c*/*.parquet
 # Lixo do Finder no macOS
 .DS_Store
 
-# Position-order experiments: raw per-decision outputs and environments
+# Experimentos de ordem: saídas brutas por decisão e ambientes
 results/position_mechanism/
 
-# SAE order mechanism: raw pilot and experiment artifacts
+# Mecanismo de ordem com SAE: artefatos brutos de piloto e experimento
 results/position_sae_mechanism/
