@@ -3,8 +3,8 @@ import unittest
 from unittest.mock import patch
 
 import torch
-from run_position import Runner
-from run_position_factorial import collect_decision
+from scripts.position_mechanism.run_position import Runner
+from scripts.position_mechanism.run_position_factorial import collect_decision
 from src.position_factorial import token_alignment
 from test_position_runner import SyntheticAgent, SyntheticModel
 

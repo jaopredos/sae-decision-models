@@ -1,5 +1,5 @@
 import unittest
-from analyze_position_factorial import interaction_metrics
+from scripts.position_mechanism.analyze_position_factorial import interaction_metrics
 
 
 class FactorialAnalysisTests(unittest.TestCase):

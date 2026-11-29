@@ -1,10 +1,10 @@
 """BF16/FP16 autocast vs. FP32 comparison for Laya multilingual on ~100 examples.
 
 Laya only autocasts on MPS/CUDA when a batch has >= `mps_amp_min_rows` (default 5) states
-(agent.py `_amp_enabled_for`; see NOTES.md); a single `predict()` call is always FP32. So the
+(agent.py `_amp_enabled_for`); a single `predict()` call is always FP32. So the
 only way to actually exercise the reduced-precision path is `predict_batch` with a large
 batch, which is what this script does, toggling `agent.amp_enabled` to force FP32 for the
-control run. Julia-1 is not covered here: on CPU it never leaves FP32 (see NOTES.md), so
+control run. Julia-1 is not covered here: on CPU it never leaves FP32, so
 there is nothing to compare for it.
 """
 import json
@@ -51,7 +51,7 @@ def main(n: int = 100):
         "n_choice_flips_reduced_vs_fp32": flips,
         "flip_rate": flips / n,
     }
-    out_path = REPO_ROOT / "results" / "dtype_check.json"
+    out_path = REPO_ROOT / "results" / "validation" / "dtype_check.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))

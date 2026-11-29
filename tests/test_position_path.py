@@ -1,8 +1,8 @@
 import unittest
 from unittest.mock import patch
 import torch
-from run_position import Runner
-from run_position_path import collect_path
+from scripts.position_mechanism.run_position import Runner
+from scripts.position_mechanism.run_position_path import collect_path
 from test_position_factorial import FactorialModel
 from test_position_runner import SyntheticAgent
 

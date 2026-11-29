@@ -1,4 +1,4 @@
-"""Hooks and subspace estimators for the position-sensitivity experiments (PROTOCOLO.md, emenda 7).
+"""Hooks and subspace estimators for the position-sensitivity experiments (docs/protocolos/sae_features/PROTOCOLO.md, emenda 7).
 
   between_class_directions  top directions of the between-class scatter of vectors X within groups (class = slot or option)
   random_subspace           random orthonormal subspace of the same dimension (null)

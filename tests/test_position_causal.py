@@ -1,4 +1,4 @@
-from run_position_causal import lab, span_of
+from scripts.rotation.run_position_causal import lab, span_of
 
 
 def test_layer_labels_cover_backbone_norm_and_head():

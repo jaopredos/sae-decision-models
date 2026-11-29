@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 import torch
-from run_position import Runner, behavioral, patching
+from scripts.position_mechanism.run_position import Runner, behavioral, patching
 from src.position import align_slots
 
 

@@ -13,7 +13,7 @@ weights; this is composition, not reimplementation of the architecture). No wind
 fast-path shortcuts are used in the manual replay, so it also checks that those shortcuts
 (`_cpu_window_encoder`, `_cpu_head`) do not change the result.
 
-Writes results/parity_check.json: max abs probability diff and argmax agreement over ~50
+Writes results/validation/parity_check_laya.json: max abs probability diff and argmax agreement over ~50
 banking20 examples, run with `torch.no_grad()` only (no weights touched).
 """
 from __future__ import annotations
@@ -119,7 +119,7 @@ def main(n_examples: int = 50):
         "method": "fresh AutoModel.from_pretrained(encoder_dir) + reused head/scorer/type_emb "
                   "submodules vs. captured agent.model.forward output, same input tensors",
     }
-    out_path = REPO_ROOT / "results" / "parity_check_laya.json"
+    out_path = REPO_ROOT / "results" / "validation" / "parity_check_laya.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))

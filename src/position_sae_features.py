@@ -14,7 +14,7 @@ def feature_delta(sae,donor_z,recipient_z,features):
 def order_gradient(runner,case,qid,q,donor,recipient):
     """Gradient of clean order-contrast dot logits through the frozen marker-only path."""
     from src.activations import capture
-    from run_position_path import patch_hook
+    from scripts.position_mechanism.run_position_path import patch_hook
     # Predict only obtains the exact official input tensors; replay them with gradients.
     import copy
     qq=copy.deepcopy(q);qq['option_order']=recipient['order']

@@ -19,10 +19,10 @@ class FeatureTests(unittest.TestCase):
         self.assertTrue(torch.equal(feature_delta(sae,zr,zr,features),torch.zeros_like(r)))
 
     def test_gradient_replay_matches_finite_difference_in_path(self):
-        from run_position import Runner
-        from run_position_sae import snapshot
-        from run_position_factorial import full_patch
-        from run_position_path import patch_hook
+        from scripts.position_mechanism.run_position import Runner
+        from scripts.position_mechanism.run_position_sae import snapshot
+        from scripts.position_mechanism.run_position_factorial import full_patch
+        from scripts.position_mechanism.run_position_path import patch_hook
         from test_position_runner import SyntheticAgent
         from test_position_factorial import FactorialModel
         from test_position_path import ToyBlock
@@ -51,10 +51,10 @@ class FeaturePipelineTests(unittest.TestCase):
     def test_collection_and_offline_audit_synthetic(self):
         import hashlib,json,tempfile
         from pathlib import Path
-        from run_position import Runner,atomic_json
-        from run_position_sae import collect as collect_reference
-        from run_position_sae_features import collect
-        from analyze_position_sae_features import analyze
+        from scripts.position_mechanism.run_position import Runner,atomic_json
+        from scripts.position_mechanism.run_position_sae import collect as collect_reference
+        from scripts.position_mechanism.run_position_sae_features import collect
+        from scripts.position_mechanism.analyze_position_sae_features import analyze
         from test_position_runner import SyntheticAgent
         from test_position_factorial import FactorialModel
         from test_position_path import ToyBlock

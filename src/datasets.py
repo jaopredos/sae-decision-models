@@ -14,9 +14,8 @@ Canonical example schema (one per *decision*, i.e. one per question):
   "gold_id": str,              # correct id (choice/noul) or correct index as str (score)
 }
 
-Banking20 and Newsgroups are documented approximations of the paper's benchmarks (see
-NOTES.md: the paper gives no class list/split for either) — we fix the approximation with a
-seed so it is reproducible, and flag it in REPORT.md.
+Banking20 and Newsgroups are documented approximations of the paper's benchmarks (the paper gives no class list/split for either) — we fix the approximation with a
+seed so it is reproducible, and flag it in the analysis.
 """
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 import unittest
 import pandas as pd
-from analyze_position_path import paired_contrast
+from scripts.position_mechanism.analyze_position_path import paired_contrast
 
 
 class PathAnalysisTests(unittest.TestCase):

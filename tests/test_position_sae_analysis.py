@@ -1,6 +1,6 @@
 import unittest
 import pandas as pd
-from analyze_position_sae import estimate
+from scripts.position_mechanism.analyze_position_sae import estimate
 
 
 class EstimateTests(unittest.TestCase):
@@ -23,7 +23,7 @@ class EstimateTests(unittest.TestCase):
 
 class PairedDifferenceTests(unittest.TestCase):
     def test_noise_is_averaged_within_direction_before_contrast(self):
-        from analyze_position_sae_diagnostics import paired_difference
+        from scripts.position_mechanism.analyze_position_sae_diagnostics import paired_difference
         ref=dict(donor_logits=[2.,0.],recipient_logits=[0.,0.])
         rows=[dict(**ref,condition='full',patched_logits=[2.,0.]),
               dict(**ref,condition='reconstructed',patched_logits=[1.6,0.]),

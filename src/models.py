@@ -2,7 +2,7 @@
 
 Laya runs in-process (this interpreter has `laya` + transformers>=5.17).
 Julia-1 runs in a dedicated subprocess under .venv_julia (transformers==5.0.0 pinned,
-see NOTES.md "Ambiente de execução" for why the two cannot share a process).
+the two packages pin incompatible `transformers` versions, so they cannot share a process).
 
 Contract: DecisionModel.predict(state, questions) -> {qid: {"type", "probabilities": {id: p},
 "selected": id}}. `questions` is {qid: {"type": "choice"|"score"|"noul", "instructions": str,
@@ -94,7 +94,7 @@ class LayaModel(DecisionModel):
 
 class JuliaModel(DecisionModel):
     """Wraps Julia-1's `load_model(...).predict(state=, questions=)` via a persistent
-    subprocess running under the dedicated `.venv_julia` interpreter (see NOTES.md)."""
+    subprocess running under the dedicated `.venv_julia` interpreter."""
 
     name = "julia1"
 

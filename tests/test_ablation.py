@@ -1,7 +1,7 @@
 import numpy as np
 import torch
 
-from run_ablation import Runner, effect, margin
+from scripts.sae.run_ablation import Runner, effect, margin
 
 
 def test_pred_marker_mask_marks_exactly_the_predicted_options_marker_across_chunks():

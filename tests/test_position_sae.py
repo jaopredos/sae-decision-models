@@ -32,8 +32,8 @@ class DecompositionTests(unittest.TestCase):
 class RunnerIntegrationTests(unittest.TestCase):
     def test_bidirectional_domain_and_path_controls(self):
         from unittest.mock import patch
-        from run_position import Runner
-        from run_position_sae import collect
+        from scripts.position_mechanism.run_position import Runner
+        from scripts.position_mechanism.run_position_sae import collect
         from test_position_runner import SyntheticAgent
         from test_position_factorial import FactorialModel
         from test_position_path import ToyBlock

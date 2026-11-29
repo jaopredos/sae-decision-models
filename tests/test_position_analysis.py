@@ -1,6 +1,6 @@
 import unittest
 import pandas as pd
-from analyze_position import behavior_metrics, cluster_interval, compare_conditions, paired_layer_contrast, projection_interval
+from scripts.position_mechanism.analyze_position import behavior_metrics, cluster_interval, compare_conditions, paired_layer_contrast, projection_interval
 
 
 class AnalysisTests(unittest.TestCase):

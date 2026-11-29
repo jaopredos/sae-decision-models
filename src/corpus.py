@@ -1,9 +1,9 @@
 """Generic-text corpus for the SAE (stage 4): download once as raw text, tokenize per model.
 
-Sources (results/sae_features/PROTOCOLO.md): English from `HuggingFaceFW/fineweb` (sample-10BT) and
+Sources (docs/protocolos/sae_features/PROTOCOLO.md): English from `HuggingFaceFW/fineweb` (sample-10BT) and
 12 languages from `HuggingFaceFW/fineweb-2` (it has no English). Shards are ~5 GB, so they are read
 by row group through `HfFileSystem` + pyarrow, one stream at a time, and stop at a token quota.
-Token quotas are counted with a reference tokenizer; every training job re-tokenizes with its own.
+Token quotas are counted with a reference tokenizer; every training run re-tokenizes with its own.
 
 `TokenStore` turns the text into fixed-format sequences `[CLS] <=510 tokens [SEP]`, split into
 train and held-out documents, with a per-sequence source tag so quality can be reported by source.

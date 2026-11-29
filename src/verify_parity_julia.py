@@ -123,7 +123,7 @@ def main():
                   "'encoder.' prefix of model.safetensors, head/scorer/type_emb reused, vs. "
                   "captured engine.model.forward output, same input tensors",
     }
-    out_path = Path(__file__).resolve().parents[1] / "results" / "parity_check_julia.json"
+    out_path = Path(__file__).resolve().parents[1] / "results" / "validation" / "parity_check_julia.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))

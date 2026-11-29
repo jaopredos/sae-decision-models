@@ -1,7 +1,7 @@
 """Statistical helpers shared by run_phaseA.py / run_phaseB.py.
 
 Operates on plain Python/NumPy, taking the per-decision records logged by src/runner.py
-(one row per (example, condition)) and computing the aggregates the REPORT.md needs.
+(one row per (example, condition)) and computing the aggregates the analysis needs.
 """
 from __future__ import annotations
 
