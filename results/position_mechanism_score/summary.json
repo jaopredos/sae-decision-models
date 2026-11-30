@@ -1,0 +1,674 @@
+[
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_01', 'all_markers')",
+  -0.00638836179830449,
+  -0.013603763797723116,
+  1.3740273033359653e-05
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_02', 'all_markers')",
+  -0.018035766368624185,
+  -0.024763858750847124,
+  -0.011466561747060148
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_03', 'all_markers')",
+  -0.014218574543148928,
+  -0.01753361646725755,
+  -0.010517682610944865
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_04', 'all_markers')",
+  -0.014450872038572208,
+  -0.017403166431824116,
+  -0.011845214855586619
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_05', 'all_markers')",
+  0.00721959177174518,
+  0.004048997256831357,
+  0.010298249831182469
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_06', 'all_markers')",
+  0.06243756106955106,
+  0.05537704843679328,
+  0.06927519847593899
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_07', 'all_markers')",
+  0.06585087762874203,
+  0.05993257826301787,
+  0.07185990403657376
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_08', 'all_markers')",
+  0.059762741809459265,
+  0.052104345140880276,
+  0.06626267216604032
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_09', 'all_markers')",
+  0.07262838879257515,
+  0.062049783072915844,
+  0.0826586165666549
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_10', 'all_markers')",
+  0.08058027655515644,
+  0.07060105560540678,
+  0.09084984425986965
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_11', 'all_markers')",
+  0.10603151210382014,
+  0.095214736298005,
+  0.11679840397186546
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_12', 'all_markers')",
+  0.16731944820706618,
+  0.14989529973916596,
+  0.18371034287856555
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_13', 'all_markers')",
+  0.16483321225422906,
+  0.14940734306198467,
+  0.18143397493347893
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_14', 'all_markers')",
+  0.2700382600041712,
+  0.24147779470255243,
+  0.29735331839728385
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_15', 'all_markers')",
+  0.3526338709953665,
+  0.32718732447049415,
+  0.3775235851338596
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_16', 'all_markers')",
+  0.3686626781067158,
+  0.3419319155567776,
+  0.3942361416820418
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_17', 'all_markers')",
+  0.4729733051229192,
+  0.44923297538776175,
+  0.49379786797592023
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_18', 'all_markers')",
+  0.6667845394213799,
+  0.6500029338516081,
+  0.6834025606109068
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_19', 'all_markers')",
+  0.7038774967499437,
+  0.6821897413593104,
+  0.7237778696172957
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_20', 'all_markers')",
+  0.7503702933476557,
+  0.7297404830662164,
+  0.7690084055743581
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_21', 'all_markers')",
+  0.9151717240961781,
+  0.9003283493168168,
+  0.9313643592074875
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_22', 'all_markers')",
+  1.0010070343054542,
+  0.9998774292282215,
+  1.0021719924885972
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('enc_final', 'all_markers')",
+  1.0010070343054542,
+  0.999879760460259,
+  1.0023147237772196
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('head_1', 'all_markers')",
+  1.0001654865393057,
+  1.0000019362857302,
+  1.000343609648548
+ ],
+ [
+  "Etapa 1: all_markers por camada",
+  "('head_2', 'all_markers')",
+  1.0,
+  1.0,
+  1.0
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_01', 'wrong_identity_all')",
+  0.006720659178318747,
+  -0.00047838940326777997,
+  0.01424893853919572
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_02', 'wrong_identity_all')",
+  0.002373152243619573,
+  -0.003006780783459276,
+  0.007555782715478827
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_03', 'wrong_identity_all')",
+  0.00176228473029873,
+  -0.0016124248674209418,
+  0.005015540879769066
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_04', 'wrong_identity_all')",
+  -0.0014961871828779829,
+  -0.0046284053938031805,
+  0.0012279472263848944
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_05', 'wrong_identity_all')",
+  0.014578836074874583,
+  0.011504409492506994,
+  0.017760480150248045
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_06', 'wrong_identity_all')",
+  0.02714206437917126,
+  0.024164649812325755,
+  0.029944522375787905
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_07', 'wrong_identity_all')",
+  0.0271234800201277,
+  0.02383025893538485,
+  0.029907591195365815
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_08', 'wrong_identity_all')",
+  0.030742748352840656,
+  0.026897736555830984,
+  0.03416186155908309
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_09', 'wrong_identity_all')",
+  0.036365042834881026,
+  0.03177349145603016,
+  0.04067433338973906
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_10', 'wrong_identity_all')",
+  0.03443865760856809,
+  0.02995255565828738,
+  0.03840329539491265
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_11', 'wrong_identity_all')",
+  0.046296652915586343,
+  0.04095511533469472,
+  0.05126570750414146
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_12', 'wrong_identity_all')",
+  0.054449737198912704,
+  0.04766835147893275,
+  0.061183007055874795
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_13', 'wrong_identity_all')",
+  0.05348284325261914,
+  0.04735191480786721,
+  0.060049985583567785
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_14', 'wrong_identity_all')",
+  0.05988219405177233,
+  0.052115653016021425,
+  0.06849013188351942
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_15', 'wrong_identity_all')",
+  0.0756710214798359,
+  0.06609354482265682,
+  0.08525089961458414
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_16', 'wrong_identity_all')",
+  0.07813946668253476,
+  0.06751546503006357,
+  0.08891674272115155
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_17', 'wrong_identity_all')",
+  0.10094343860133771,
+  0.08936219120363187,
+  0.11340296693326543
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_18', 'wrong_identity_all')",
+  0.1652003798673343,
+  0.14094911281934402,
+  0.19059899184129395
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_19', 'wrong_identity_all')",
+  0.17284678623063782,
+  0.1493344416632069,
+  0.19736024634028287
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_20', 'wrong_identity_all')",
+  0.2068617996247332,
+  0.18317374161315814,
+  0.23042190624694694
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_21', 'wrong_identity_all')",
+  0.2808678864942298,
+  0.25733719436503544,
+  0.30451462900221526
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_22', 'wrong_identity_all')",
+  0.3281560785686807,
+  0.3086762480544782,
+  0.34697924366514554
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('enc_final', 'wrong_identity_all')",
+  0.3281560785686807,
+  0.3061644212279077,
+  0.3488265275182059
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('head_1', 'wrong_identity_all')",
+  0.32952994370262517,
+  0.3076398697031061,
+  0.3490663689683375
+ ],
+ [
+  "Etapa 1: wrong_identity_all por camada",
+  "('head_2', 'wrong_identity_all')",
+  0.3297351328343502,
+  0.3090351388780041,
+  0.3489280306138275
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_01', 'norm')",
+  -0.00014594529205144601,
+  -0.0030469731410663983,
+  0.0024058504963892905
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_02', 'norm')",
+  0.0012959578469770715,
+  -0.0011593281075755622,
+  0.003664221837302211
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_03', 'norm')",
+  -0.0005764166072934883,
+  -0.0024075943945240023,
+  0.0013825822513803764
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_04', 'norm')",
+  0.001573790717278202,
+  -3.88508555412855e-05,
+  0.003217791672980849
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_05', 'norm')",
+  -0.0002137984413318944,
+  -0.0011848699928426792,
+  0.0008314822333036803
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_06', 'norm')",
+  -0.002863095834332664,
+  -0.004917939361170944,
+  -0.001065082927424026
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_07', 'norm')",
+  -0.0005914397496574055,
+  -0.002208183075716566,
+  0.0010666301724888035
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_08', 'norm')",
+  -4.2235462150605746e-05,
+  -0.0016364764103623266,
+  0.0017103407742784377
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_09', 'norm')",
+  0.0013820980572004792,
+  -0.000588713744444607,
+  0.0035354844487873564
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_10', 'norm')",
+  0.0010918413404484566,
+  -0.0013368520774279127,
+  0.003552514908781478
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_11', 'norm')",
+  0.0034116153730020184,
+  0.0013116606557816133,
+  0.005648440546245841
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_12', 'norm')",
+  0.008265107280227052,
+  0.004712874451117504,
+  0.011840322890032123
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_13', 'norm')",
+  0.003933913716770878,
+  0.0010020716478661568,
+  0.00696104331552134
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_14', 'norm')",
+  0.004292623575533217,
+  0.0007833928934012058,
+  0.0075748761624833075
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_15', 'norm')",
+  0.005780810679404787,
+  0.0020206918549657963,
+  0.009585388815508054
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_16', 'norm')",
+  0.004300977715130794,
+  0.0005695162868792503,
+  0.007847253141719709
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_17', 'norm')",
+  0.004502954008053588,
+  0.0009997190876775137,
+  0.007797499443825423
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_18', 'norm')",
+  0.0033759367315174833,
+  -0.0007001807530019704,
+  0.007455217629215666
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_19', 'norm')",
+  0.0031410291670530706,
+  -0.0008339065740693342,
+  0.006772182147226928
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_20', 'norm')",
+  0.005063158541521228,
+  0.0014476734784347877,
+  0.008575672858157154
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_21', 'norm')",
+  0.009569453414657968,
+  0.005805344161246949,
+  0.013415423834433646
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_22', 'norm')",
+  0.0026707852170261407,
+  -0.0012138292663841763,
+  0.006633037974547963
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('enc_final', 'norm')",
+  0.004776367031210572,
+  0.002160382402390011,
+  0.00760345566799659
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('head_1', 'norm')",
+  0.013707501083688364,
+  0.009933673929010827,
+  0.01756268047735491
+ ],
+ [
+  "Etapa 1: ru\u00eddo de mesma norma por camada",
+  "('head_2', 'norm')",
+  0.02454306400071443,
+  0.02050685876469013,
+  0.02846967739453763
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_17', 'all_tokens', 'aligned')",
+  0.768776678654586,
+  0.7364614544851096,
+  0.8008397619040354
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_17', 'markers', 'aligned')",
+  0.4729733051229192,
+  0.4500022462773436,
+  0.4942678916849328
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_17', 'nonmarkers', 'aligned')",
+  0.299402358791568,
+  0.2571234396322043,
+  0.34022347585043333
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_18', 'all_tokens', 'aligned')",
+  0.8532286379110905,
+  0.8261113094109043,
+  0.8808339909629149
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_18', 'markers', 'aligned')",
+  0.6667845394213799,
+  0.6501869125493818,
+  0.6821712366955618
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_18', 'nonmarkers', 'aligned')",
+  0.1918762381200095,
+  0.1705516114620316,
+  0.21373403513014827
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_final', 'all_tokens', 'aligned')",
+  0.9999999961576362,
+  0.9999999844209724,
+  1.0000000074243558
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_final', 'markers', 'aligned')",
+  1.0010070343054542,
+  0.9998083433644707,
+  1.0022671075417011
+ ],
+ [
+  "Etapa 2: fatorial (aligned)",
+  "('enc_final', 'nonmarkers', 'aligned')",
+  -0.0010070255381148833,
+  -0.002185008556903501,
+  9.629449066611044e-05
+ ],
+ [
+  "Etapa 3: path (P)",
+  "noise_to_markers18",
+  0.0020293341952987405,
+  -0.001509504654178111,
+  0.005856234857741692
+ ],
+ [
+  "Etapa 3: path (P)",
+  "nonmarkers17",
+  0.299402358791568,
+  0.2570426545496549,
+  0.3442653016098233
+ ],
+ [
+  "Etapa 3: path (P)",
+  "reset_all18",
+  0.0,
+  0.0,
+  0.0
+ ],
+ [
+  "Etapa 3: path (P)",
+  "self_patch",
+  0.0,
+  0.0,
+  0.0
+ ],
+ [
+  "Etapa 3: path (P)",
+  "to_markers18",
+  0.11422715282680099,
+  0.09235362592340286,
+  0.1401338693026715
+ ],
+ [
+  "Etapa 3: path (P)",
+  "to_markers18_clamp_attention",
+  0.0,
+  0.0,
+  0.0
+ ],
+ [
+  "Etapa 3: path (P)",
+  "to_markers18_clamp_mlp",
+  0.08583265655162449,
+  0.06942091613697812,
+  0.10377373588989787
+ ],
+ [
+  "Etapa 3: path (P)",
+  "to_nonmarkers18",
+  0.1854850665069847,
+  0.1656160276740768,
+  0.2069961786786936
+ ],
+ [
+  "Etapa 3: to_markers18 \u2212 nonmarkers17 (pareado)",
+  "to_markers18",
+  -0.18517520596476703,
+  -0.20701217681588674,
+  -0.1644378693823906
+ ],
+ [
+  "Etapa 3: to_markers18_clamp_attention \u2212 nonmarkers17 (pareado)",
+  "to_markers18_clamp_attention",
+  -0.299402358791568,
+  -0.3425112484588057,
+  -0.25857593250335964
+ ],
+ [
+  "Etapa 3: to_markers18_clamp_mlp \u2212 nonmarkers17 (pareado)",
+  "to_markers18_clamp_mlp",
+  -0.21356970223994354,
+  -0.24270079029748157,
+  -0.18685368386149317
+ ],
+ [
+  "Etapa 3: to_nonmarkers18 \u2212 nonmarkers17 (pareado)",
+  "to_nonmarkers18",
+  -0.1139172922845833,
+  -0.1392153613590183,
+  -0.08945136349804092
+ ]
+]
