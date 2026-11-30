@@ -79,7 +79,16 @@ def main():
     ap.add_argument("--n", type=int, default=300)
     ap.add_argument("--only-dataset", default=None)
     ap.add_argument("--skip-sanity", action="store_true", help="skip A1 Laya-English run")
+    ap.add_argument("--aggregate-only", action="store_true",
+                    help="skip inference; rebuild results/phaseA_table.csv + figures from "
+                         "whatever logs/phaseA_*.jsonl files already exist on disk")
     args = ap.parse_args()
+
+    if args.aggregate_only:
+        models = ["laya_english", "laya_multilingual", "julia1"]
+        datasets = DATASET_LOADERS
+        aggregate_and_plot(models, datasets)
+        return
 
     datasets = {args.only_dataset: DATASET_LOADERS[args.only_dataset]} if args.only_dataset \
         else DATASET_LOADERS
@@ -109,9 +118,13 @@ def main():
             run_sweep(julia, exs, log_path("julia1", name))
 
     # ---- Aggregate ----
+    models = (["laya_english"] if not args.skip_sanity else []) + ["laya_multilingual", "julia1"]
+    aggregate_and_plot(models, datasets)
+
+
+def aggregate_and_plot(models, datasets):
     print("\n=== Aggregating ===", flush=True)
     rows = []
-    models = (["laya_english"] if not args.skip_sanity else []) + ["laya_multilingual", "julia1"]
     for model_name in models:
         for name in datasets:
             p = log_path(model_name, name)
